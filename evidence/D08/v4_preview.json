@@ -1,0 +1,65 @@
+[
+  {
+    "case": {
+      "id": "S1",
+      "category": "store hours",
+      "utterances": [
+        "What time does your Austin store open on Sunday?"
+      ],
+      "expect_subagent": "store_hours",
+      "expect_action": "get_store_hours"
+    },
+    "turns": [
+      {
+        "utterance": "What time does your Austin store open on Sunday?",
+        "reply": "The NovaHome Austin store opens on Sunday at 10:00 AM and closes at 6:00 PM. Would you like directions or info about another location?",
+        "planId": "01a23dc2-55cf-78a0-ad92-5e32f9f980bf",
+        "subagent": "store_hours",
+        "actions": [
+          {
+            "name": "get_store_hours",
+            "input": {
+              "city": "Austin"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": null
+      }
+    ],
+    "pass": true,
+    "sessionId": "01a23dc2-3010-7ff2-8c55-5c0c10fa554f"
+  },
+  {
+    "case": {
+      "id": "S2",
+      "category": "store hours (multi-turn)",
+      "utterances": [
+        "Is your store open late on Saturdays?",
+        "Chicago"
+      ],
+      "expect_subagent": "store_hours",
+      "expect_action": "get_store_hours"
+    },
+    "turns": [
+      {
+        "utterance": "Is your store open late on Saturdays?",
+        "reply": "Could you tell me which city’s NovaHome store you’re interested in? I’ll check the Saturday hours for you.",
+        "planId": "01a23dc2-bea0-7789-a087-8ed3cbaad89b",
+        "subagent": "store_hours",
+        "actions": [],
+        "adherence": null
+      },
+      {
+        "utterance": "Chicago",
+        "reply": "The Chicago NovaHome store’s Saturday hours are: 10:00 AM to 8:00 PM. If you need info for a different day or another location, let me know!",
+        "planId": "01a23dc2-e01a-7f9b-885b-568c862cfc74",
+        "subagent": "topic_selector",
+        "actions": [],
+        "adherence": "HIGH"
+      }
+    ],
+    "pass": false,
+    "sessionId": "01a23dc2-a5bd-7606-b450-6d88d1f5251d"
+  }
+]

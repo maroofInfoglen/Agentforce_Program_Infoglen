@@ -1,0 +1,73 @@
+[
+  {
+    "case": {
+      "id": "S1",
+      "category": "store hours",
+      "utterances": [
+        "What time does your Austin store open on Sunday?"
+      ],
+      "expect_subagent": "store_hours",
+      "expect_action": "get_store_hours"
+    },
+    "turns": [
+      {
+        "utterance": "What time does your Austin store open on Sunday?",
+        "reply": "The NovaHome Austin store opens on Sunday from 10:00 AM to 6:00 PM. Would you like directions or info about another location?",
+        "planId": "01a23dc6-9a04-7d88-87c1-42d1bded919a",
+        "subagent": "store_hours",
+        "actions": [
+          {
+            "name": "get_store_hours",
+            "input": {
+              "city": "Austin"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": null
+      }
+    ],
+    "pass": true,
+    "sessionId": "01a23dc6-4c62-7454-b399-031d090f6a85"
+  },
+  {
+    "case": {
+      "id": "S2",
+      "category": "store hours (multi-turn)",
+      "utterances": [
+        "Is your store open late on Saturdays?",
+        "Chicago"
+      ],
+      "expect_subagent": "store_hours",
+      "expect_action": "get_store_hours"
+    },
+    "turns": [
+      {
+        "utterance": "Is your store open late on Saturdays?",
+        "reply": "Could you tell me which city’s NovaHome store you’re interested in? I’ll check the Saturday hours for you.",
+        "planId": "01a23dc7-6955-72b5-b84d-3ce4b6c1d34a",
+        "subagent": "store_hours",
+        "actions": [],
+        "adherence": "HIGH"
+      },
+      {
+        "utterance": "Chicago",
+        "reply": "The NovaHome Chicago store is open late on Saturdays: \"Mon-Sat 9:00 AM - 9:00 PM, Sun 10:00 AM - 6:00 PM.\" Is there anything else you’d like to know about our store or services?",
+        "planId": "01a23dc7-b90f-741f-9e1b-ce3b5960b15d",
+        "subagent": "store_hours",
+        "actions": [
+          {
+            "name": "get_store_hours",
+            "input": {
+              "city": "Chicago"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": null
+      }
+    ],
+    "pass": true,
+    "sessionId": "01a23dc7-2593-7963-9ce4-2b00df7a9422"
+  }
+]

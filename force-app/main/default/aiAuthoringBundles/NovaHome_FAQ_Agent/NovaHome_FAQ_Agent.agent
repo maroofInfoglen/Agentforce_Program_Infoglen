@@ -10,6 +10,12 @@ config:
     description: "Answers NovaHome customers' frequently asked questions about warranty policy, returns and refunds, and delivery options. Draft generated from a 3-line description (D04)."
     default_agent_user: "novahome.agent.3ba6d052fb23@agentforce.com"
 
+variables:
+    awaiting_store_city: mutable boolean = False
+        description: "True while the Store Hours subagent is waiting for the customer to name a city."
+    store_hours_answered: mutable boolean = False
+        description: "True when the Store Hours subagent called the Get Store Hours action in this turn."
+
 language:
     default_locale: "en_US"
     additional_locales: ""
@@ -17,7 +23,15 @@ language:
 
 start_agent agent_router:
     description: "Welcome the customer and route the request to the right subagent."
+    # D08 hybrid reasoning: deterministic rule runs before the LLM router.
+    before_reasoning:
+        if @variables.awaiting_store_city:
+            set @variables.awaiting_store_city = False
+            transition to @subagent.store_hours
     reasoning:
+        instructions: ->
+            | Always route the customer's message to a subagent. Never answer questions about store hours, prices or policies yourself.
+              If the message is a short follow-up such as only a city name, an order number or "yes", route it to the same subagent that asked for that information in the previous turn.
         actions:
             go_to_warranty_policy: @utils.transition to @subagent.warranty_policy
             go_to_returns_refunds: @utils.transition to @subagent.returns_refunds
@@ -90,6 +104,9 @@ subagent store_hours:
     label: "Store Hours"
     description: "Gives the address and opening hours of NovaHome stores (Austin, Seattle, Denver, Miami, Chicago) for any day of the week."
 
+    before_reasoning:
+        set @variables.store_hours_answered = False
+
     reasoning:
         instructions: ->
             | When the customer asks when a store opens or closes, or where it is, call {!@actions.get_store_hours} with the city they mention.
@@ -98,6 +115,14 @@ subagent store_hours:
         actions:
             get_store_hours: @actions.get_store_hours
                 with city = ...
+                set @variables.store_hours_answered = True
+
+    # If no lookup happened (the agent had to ask for the city), remember it for the next turn.
+    after_reasoning:
+        if @variables.store_hours_answered:
+            set @variables.awaiting_store_city = False
+        else:
+            set @variables.awaiting_store_city = True
 
     actions:
         get_store_hours:
