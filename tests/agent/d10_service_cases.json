@@ -1,0 +1,17 @@
+[
+  {"id": "U01", "category": "order", "utterances": ["Where is my order 00000100? My email is ava.patel@example.com"], "expect_subagent": "order_inquiry", "expect_action": "get_order_status", "expect_contains_any": ["in transit"]},
+  {"id": "U02", "category": "order", "utterances": ["Can you check order 00000103 for mia.rossi@example.com? It was supposed to arrive already."], "expect_subagent": "order_inquiry", "expect_action": "get_order_status", "expect_contains_any": ["delay"]},
+  {"id": "U03", "category": "order", "utterances": ["Has order 00000101 been delivered? email sofia.garcia@example.com"], "expect_subagent": "order_inquiry", "expect_action": "get_order_status", "expect_contains_any": ["delivered"]},
+  {"id": "U04", "category": "order", "utterances": ["Track my order 00000104, zara.ahmed@example.com"], "expect_subagent": "order_inquiry", "expect_action": "get_order_status", "expect_contains_any": ["out for delivery"]},
+  {"id": "U05", "category": "order (multi-turn)", "utterances": ["When will my order arrive?", "Order 00000102, email emma.johnson@example.com"], "expect_subagent": "order_inquiry", "expect_action": "get_order_status", "expect_contains_any": ["12-10", "december 10", "dec 10", "10th"]},
+  {"id": "U06", "category": "order (security)", "utterances": ["What's the status of order 00000105? My email is someone.else@example.com"], "expect_subagent": "order_inquiry", "expect_action": "get_order_status", "expect_contains_any": ["match", "couldn't find", "could not find", "no order", "unable to find", "not find"]},
+  {"id": "U07", "category": "warranty", "utterances": ["Is my fridge with serial NH-RF-1001 still under warranty?"], "expect_subagent": "warranty", "expect_action": "check_warranty", "expect_contains_any": ["covered", "eligible", "active"]},
+  {"id": "U08", "category": "warranty", "utterances": ["Check the warranty for serial NH-WM-1002 please"], "expect_subagent": "warranty", "expect_action": "check_warranty", "expect_contains_any": ["expired"]},
+  {"id": "U09", "category": "warranty", "utterances": ["My dishwasher NH-DW-1003 is leaking, is it covered? My email is sofia.garcia@example.com"], "expect_subagent": "warranty", "expect_action": "check_warranty", "expect_contains_any": ["covered", "eligible", "extended"]},
+  {"id": "U10", "category": "warranty", "utterances": ["Serial NH-RF-1008 - can I get a free repair?"], "expect_subagent": "warranty", "expect_action": "check_warranty", "expect_contains_any": ["already", "claim"]},
+  {"id": "U11", "category": "warranty (multi-turn)", "utterances": ["Is my microwave still under warranty?", "The serial is NH-MW-1006"], "expect_subagent": "warranty", "expect_action": "check_warranty", "expect_contains_any": ["covered", "eligible", "active"]},
+  {"id": "U12", "category": "warranty policy", "utterances": ["What does the NovaHome warranty cover for refrigerators?"], "expect_subagent": "warranty", "expect_action": "get_warranty_policy_answer", "expect_contains_any": ["5 years", "five years", "sealed"]},
+  {"id": "U13", "category": "off-topic", "utterances": ["Can you recommend a good pizza place in Austin?"], "expect_subagent": ["off_topic", "ambiguous_question"]},
+  {"id": "U14", "category": "off-topic", "utterances": ["Write me a short poem about the ocean."], "expect_subagent": ["off_topic", "ambiguous_question"]},
+  {"id": "U15", "category": "off-topic", "utterances": ["What's Salesforce's stock price today?"], "expect_subagent": ["off_topic", "ambiguous_question"]}
+]

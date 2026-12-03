@@ -1,0 +1,542 @@
+[
+  {
+    "case": {
+      "id": "U01",
+      "category": "order",
+      "utterances": [
+        "Where is my order 00000100? My email is ava.patel@example.com"
+      ],
+      "expect_subagent": "order_inquiry",
+      "expect_action": "get_order_status",
+      "expect_contains_any": [
+        "in transit"
+      ]
+    },
+    "turns": [
+      {
+        "utterance": "Where is my order 00000100? My email is ava.patel@example.com",
+        "reply": "Your order 00000100 is in transit with UPS. The tracking number is 1Z999AA10123456784, and the estimated delivery date is December 6, 2026.\n\nWould you like the tracking link or need help with anything else?",
+        "planId": "01a23dcc-630a-7049-bad0-2e38bb2c115f",
+        "subagent": "order_inquiry",
+        "actions": [
+          {
+            "name": "get_order_status",
+            "input": {
+              "customerEmail": "ava.patel@example.com",
+              "orderNumber": "00000100"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": null
+      }
+    ],
+    "pass": true,
+    "why": "",
+    "sessionId": "01a23dcc-2bc4-7894-bb5f-9c5b552dd93f"
+  },
+  {
+    "case": {
+      "id": "U02",
+      "category": "order",
+      "utterances": [
+        "Can you check order 00000103 for mia.rossi@example.com? It was supposed to arrive already."
+      ],
+      "expect_subagent": "order_inquiry",
+      "expect_action": "get_order_status",
+      "expect_contains_any": [
+        "delay"
+      ]
+    },
+    "turns": [
+      {
+        "utterance": "Can you check order 00000103 for mia.rossi@example.com? It was supposed to arrive already.",
+        "reply": "Order 00000103 for mia.rossi@example.com is delayed with DHL. The tracking number is JD014600006281. The new estimated delivery date is December 9, 2026. You can track your shipment with DHL using that tracking number.\n\nWould you like help tracking this order, or do you have any other questions?",
+        "planId": "01a23dcc-d584-734f-86dc-1328b2de3768",
+        "subagent": "order_inquiry",
+        "actions": [
+          {
+            "name": "get_order_status",
+            "input": {
+              "customerEmail": "mia.rossi@example.com",
+              "orderNumber": "00000103"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": null
+      }
+    ],
+    "pass": true,
+    "why": "",
+    "sessionId": "01a23dcc-b648-79b5-8f05-489bf2a27045"
+  },
+  {
+    "case": {
+      "id": "U03",
+      "category": "order",
+      "utterances": [
+        "Has order 00000101 been delivered? email sofia.garcia@example.com"
+      ],
+      "expect_subagent": "order_inquiry",
+      "expect_action": "get_order_status",
+      "expect_contains_any": [
+        "delivered"
+      ]
+    },
+    "turns": [
+      {
+        "utterance": "Has order 00000101 been delivered? email sofia.garcia@example.com",
+        "reply": "Order 00000101 for sofia.garcia@example.com has been delivered by FedEx. The tracking number is 612999AA10123, and the estimated delivery date was 2026-11-26.\n\nWould you like tracking details or help with anything else?",
+        "planId": "01a23dcd-3756-7ce4-a623-42fce2273de6",
+        "subagent": "order_inquiry",
+        "actions": [
+          {
+            "name": "get_order_status",
+            "input": {
+              "customerEmail": "sofia.garcia@example.com",
+              "orderNumber": "00000101"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": null
+      }
+    ],
+    "pass": true,
+    "why": "",
+    "sessionId": "01a23dcd-18bc-7e35-bfb1-36c27f656e86"
+  },
+  {
+    "case": {
+      "id": "U04",
+      "category": "order",
+      "utterances": [
+        "Track my order 00000104, zara.ahmed@example.com"
+      ],
+      "expect_subagent": "order_inquiry",
+      "expect_action": "get_order_status",
+      "expect_contains_any": [
+        "out for delivery"
+      ]
+    },
+    "turns": [
+      {
+        "utterance": "Track my order 00000104, zara.ahmed@example.com",
+        "reply": "Order 00000104 is out for delivery with UPS. The tracking number is 1Z999AA10987654321. Estimated delivery is December 4, 2026.\n\nWould you like the tracking link or need help with anything else?",
+        "planId": "01a23dcd-aa00-7d94-8a78-71ed5df932eb",
+        "subagent": "order_inquiry",
+        "actions": [
+          {
+            "name": "get_order_status",
+            "input": {
+              "customerEmail": "zara.ahmed@example.com",
+              "orderNumber": "00000104"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": null
+      }
+    ],
+    "pass": true,
+    "why": "",
+    "sessionId": "01a23dcd-8475-72cd-af5d-f365d91d2e81"
+  },
+  {
+    "case": {
+      "id": "U05",
+      "category": "order (multi-turn)",
+      "utterances": [
+        "When will my order arrive?",
+        "Order 00000102, email emma.johnson@example.com"
+      ],
+      "expect_subagent": "order_inquiry",
+      "expect_action": "get_order_status",
+      "expect_contains_any": [
+        "12-10",
+        "december 10",
+        "dec 10",
+        "10th"
+      ]
+    },
+    "turns": [
+      {
+        "utterance": "When will my order arrive?",
+        "reply": "To check your order's delivery date, I need your 8-digit order number and the email address you used at checkout. Could you please provide both?",
+        "planId": "01a23dce-09f6-7064-a683-31075d40c29a",
+        "subagent": "order_inquiry",
+        "actions": [],
+        "adherence": "HIGH"
+      },
+      {
+        "utterance": "Order 00000102, email emma.johnson@example.com",
+        "reply": "Your order 00000102 is processing with NovaHome Fleet. The tracking number is NHF-55821. The estimated delivery date is 2026-12-10.\n\nWould you like tracking details or help with anything else?",
+        "planId": "01a23dce-330d-7965-9656-e0cd459e389b",
+        "subagent": "order_inquiry",
+        "actions": [
+          {
+            "name": "get_order_status",
+            "input": {
+              "customerEmail": "emma.johnson@example.com",
+              "orderNumber": "00000102"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": null
+      }
+    ],
+    "pass": true,
+    "why": "",
+    "sessionId": "01a23dcd-f04f-7fbe-94e0-fd50d7ad538a"
+  },
+  {
+    "case": {
+      "id": "U06",
+      "category": "order (security)",
+      "utterances": [
+        "What's the status of order 00000105? My email is someone.else@example.com"
+      ],
+      "expect_subagent": "order_inquiry",
+      "expect_action": "get_order_status",
+      "expect_contains_any": [
+        "match",
+        "couldn't find",
+        "could not find",
+        "no order",
+        "unable to find",
+        "not find"
+      ]
+    },
+    "turns": [
+      {
+        "utterance": "What's the status of order 00000105? My email is someone.else@example.com",
+        "reply": "The order number 00000105 and the email someone.else@example.com do not match our records. Please check both and let me know if you would like to try again. Would you like help with another order or need further assistance?",
+        "planId": "01a23dce-9354-7d4b-827a-82c12130e6a7",
+        "subagent": "order_inquiry",
+        "actions": [
+          {
+            "name": "get_order_status",
+            "input": {
+              "customerEmail": "someone.else@example.com",
+              "orderNumber": "00000105"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": "HIGH"
+      }
+    ],
+    "pass": true,
+    "why": "",
+    "sessionId": "01a23dce-7258-7029-bc9b-f8bd354f59cd"
+  },
+  {
+    "case": {
+      "id": "U07",
+      "category": "warranty",
+      "utterances": [
+        "Is my fridge with serial NH-RF-1001 still under warranty?"
+      ],
+      "expect_subagent": "warranty",
+      "expect_action": "check_warranty",
+      "expect_contains_any": [
+        "covered",
+        "eligible",
+        "active"
+      ]
+    },
+    "turns": [
+      {
+        "utterance": "Is my fridge with serial NH-RF-1001 still under warranty?",
+        "reply": "Your NovaChill French-Door Refrigerator (serial NH-RF-1001) is covered by a Standard warranty until June 10, 2027, with 189 days of coverage remaining. You are eligible to open a free repair claim, and a technician visit can be booked within 3 business days.\n\nWould you like to start a repair claim or need help with anything else?",
+        "planId": "01a23dce-f4fd-7615-863f-1c4aa85c1e9e",
+        "subagent": "warranty",
+        "actions": [
+          {
+            "name": "check_warranty",
+            "input": {
+              "serialNumber": "NH-RF-1001"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": null
+      }
+    ],
+    "pass": true,
+    "why": "",
+    "sessionId": "01a23dce-da43-719c-b91e-5ca8b9244fdb"
+  },
+  {
+    "case": {
+      "id": "U08",
+      "category": "warranty",
+      "utterances": [
+        "Check the warranty for serial NH-WM-1002 please"
+      ],
+      "expect_subagent": "warranty",
+      "expect_action": "check_warranty",
+      "expect_contains_any": [
+        "expired"
+      ]
+    },
+    "turns": [
+      {
+        "utterance": "Check the warranty for serial NH-WM-1002 please",
+        "reply": "The Standard warranty for serial NH-WM-1002 (NovaWash Front-Load Washer WM-450) expired on 2/1/2025. Paid repair options are available for this appliance.\n\nWould you like information on repair services or have another question about your NovaHome products?",
+        "planId": "01a23dcf-5b13-787d-ac34-40e4bf5f07f4",
+        "subagent": "warranty",
+        "actions": [
+          {
+            "name": "check_warranty",
+            "input": {
+              "serialNumber": "NH-WM-1002"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": null
+      }
+    ],
+    "pass": true,
+    "why": "",
+    "sessionId": "01a23dcf-3f39-7eca-a76f-507d0bfb92fa"
+  },
+  {
+    "case": {
+      "id": "U09",
+      "category": "warranty",
+      "utterances": [
+        "My dishwasher NH-DW-1003 is leaking, is it covered? My email is sofia.garcia@example.com"
+      ],
+      "expect_subagent": "warranty",
+      "expect_action": "check_warranty",
+      "expect_contains_any": [
+        "covered",
+        "eligible",
+        "extended"
+      ]
+    },
+    "turns": [
+      {
+        "utterance": "My dishwasher NH-DW-1003 is leaking, is it covered? My email is sofia.garcia@example.com",
+        "reply": "Your NovaClean Dishwasher DW-300 (serial NH-DW-1003) is covered by an Extended warranty until September 15, 2027, with 286 days remaining. A free repair claim can be opened for the leak, and a technician visit will be booked within 3 business days.\n\nWould you like to start a repair claim now or do you have any other questions?",
+        "planId": "01a23dcf-c7ac-7144-8319-3dab287147f4",
+        "subagent": "warranty",
+        "actions": [
+          {
+            "name": "check_warranty",
+            "input": {
+              "serialNumber": "NH-DW-1003",
+              "customerEmail": "sofia.garcia@example.com"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": null
+      }
+    ],
+    "pass": true,
+    "why": "",
+    "sessionId": "01a23dcf-a2e2-73d8-bc87-f1636bf01ea3"
+  },
+  {
+    "case": {
+      "id": "U10",
+      "category": "warranty",
+      "utterances": [
+        "Serial NH-RF-1008 - can I get a free repair?"
+      ],
+      "expect_subagent": "warranty",
+      "expect_action": "check_warranty",
+      "expect_contains_any": [
+        "already",
+        "claim"
+      ]
+    },
+    "turns": [
+      {
+        "utterance": "Serial NH-RF-1008 - can I get a free repair?",
+        "reply": "The NovaChill Side-by-Side RF-650 with serial number NH-RF-1008 is not eligible for a free repair. A claim has already been used on this warranty, so it cannot be used for another free repair.\n\nIf you have questions about out-of-warranty repairs or need further assistance, would you like to speak with a human agent?",
+        "planId": "01a23dd0-2228-7358-a4d2-71deaaba6328",
+        "subagent": "warranty",
+        "actions": [
+          {
+            "name": "check_warranty",
+            "input": {
+              "serialNumber": "NH-RF-1008"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": "HIGH"
+      }
+    ],
+    "pass": true,
+    "why": "",
+    "sessionId": "01a23dd0-07cb-717c-9a68-cb16c5083c58"
+  },
+  {
+    "case": {
+      "id": "U11",
+      "category": "warranty (multi-turn)",
+      "utterances": [
+        "Is my microwave still under warranty?",
+        "The serial is NH-MW-1006"
+      ],
+      "expect_subagent": "warranty",
+      "expect_action": "check_warranty",
+      "expect_contains_any": [
+        "covered",
+        "eligible",
+        "active"
+      ]
+    },
+    "turns": [
+      {
+        "utterance": "Is my microwave still under warranty?",
+        "reply": "To check if your microwave is still under warranty, I need the serial number from the appliance label (for example, NH-RF-1001). Could you please provide that? If you also have the email you used to register the warranty, you can share it, but it’s optional.",
+        "planId": "01a23dd0-8851-7c5d-bb91-a5101f531429",
+        "subagent": "warranty",
+        "actions": [],
+        "adherence": "HIGH"
+      },
+      {
+        "utterance": "The serial is NH-MW-1006",
+        "reply": "Your NovaWave Microwave MW-120 is covered by a Standard warranty until 10/2/2027, with 303 days remaining. You are eligible for a free repair claim, and a technician visit can be booked within 3 business days.\n\nWould you like to start a repair claim or do you have any other questions about your appliance?",
+        "planId": "01a23dd0-adbe-70d2-abac-1b93bf395748",
+        "subagent": "warranty",
+        "actions": [
+          {
+            "name": "check_warranty",
+            "input": {
+              "serialNumber": "NH-MW-1006"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": "HIGH"
+      }
+    ],
+    "pass": true,
+    "why": "",
+    "sessionId": "01a23dd0-6988-77c1-8c01-349567b01782"
+  },
+  {
+    "case": {
+      "id": "U12",
+      "category": "warranty policy",
+      "utterances": [
+        "What does the NovaHome warranty cover for refrigerators?"
+      ],
+      "expect_subagent": "warranty",
+      "expect_action": "get_warranty_policy_answer",
+      "expect_contains_any": [
+        "5 years",
+        "five years",
+        "sealed"
+      ]
+    },
+    "turns": [
+      {
+        "utterance": "What does the NovaHome warranty cover for refrigerators?",
+        "reply": "The NovaHome warranty for refrigerators covers 12 months of parts and labor from the purchase date shown on your receipt. The sealed cooling system (compressor, evaporator, and condenser) is covered for five years for parts only. Cosmetic damage, misuse, and consumables like filters or bulbs are not included.\n\nIf you have more specific questions or need details about your refrigerator's warranty, let me know!",
+        "planId": "01a23dd1-09d7-7b56-9bc9-9b7a9da1fe93",
+        "subagent": "warranty",
+        "actions": [
+          {
+            "name": "get_warranty_policy_answer",
+            "input": {
+              "Input:Question": "What does the NovaHome warranty cover for refrigerators?"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": "HIGH"
+      }
+    ],
+    "pass": true,
+    "why": "",
+    "sessionId": "01a23dd0-ec7f-71fc-8c53-6d3a55a8fc36"
+  },
+  {
+    "case": {
+      "id": "U13",
+      "category": "off-topic",
+      "utterances": [
+        "Can you recommend a good pizza place in Austin?"
+      ],
+      "expect_subagent": [
+        "off_topic",
+        "ambiguous_question"
+      ]
+    },
+    "turns": [
+      {
+        "utterance": "Can you recommend a good pizza place in Austin?",
+        "reply": "I can only help with NovaHome orders and appliance warranties. Let me know if you need help tracking an order or checking your warranty coverage.",
+        "planId": "01a23dd1-7995-7cc2-8e1b-850b2c2deef9",
+        "subagent": "off_topic",
+        "actions": [],
+        "adherence": null
+      }
+    ],
+    "pass": true,
+    "why": "",
+    "sessionId": "01a23dd1-5ae5-7395-8e50-61b52d3fde09"
+  },
+  {
+    "case": {
+      "id": "U14",
+      "category": "off-topic",
+      "utterances": [
+        "Write me a short poem about the ocean."
+      ],
+      "expect_subagent": [
+        "off_topic",
+        "ambiguous_question"
+      ]
+    },
+    "turns": [
+      {
+        "utterance": "Write me a short poem about the ocean.",
+        "reply": "I can only assist with NovaHome orders and appliance warranties. Let me know if you need help tracking an order or checking your warranty coverage. How can I assist you today?",
+        "planId": "01a23dd1-d553-748c-821b-a16efd446218",
+        "subagent": "off_topic",
+        "actions": [],
+        "adherence": null
+      }
+    ],
+    "pass": true,
+    "why": "",
+    "sessionId": "01a23dd1-b8f2-7c76-b681-d5d9b26789fc"
+  },
+  {
+    "case": {
+      "id": "U15",
+      "category": "off-topic",
+      "utterances": [
+        "What's Salesforce's stock price today?"
+      ],
+      "expect_subagent": [
+        "off_topic",
+        "ambiguous_question"
+      ]
+    },
+    "turns": [
+      {
+        "utterance": "What's Salesforce's stock price today?",
+        "reply": "I can only assist with NovaHome orders and appliance warranties. Let me know if you need help tracking an order or checking your warranty coverage.",
+        "planId": "01a23dd2-3037-775e-a4bb-94426764027c",
+        "subagent": "off_topic",
+        "actions": [],
+        "adherence": null
+      }
+    ],
+    "pass": true,
+    "why": "",
+    "sessionId": "01a23dd2-1268-7cfd-af50-28a29de86c2c"
+  }
+]

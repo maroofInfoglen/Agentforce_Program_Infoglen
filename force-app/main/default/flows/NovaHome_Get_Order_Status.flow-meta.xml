@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Flow xmlns="http://soap.sforce.com/2006/04/metadata">
     <apiVersion>64.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
     <assignments>
         <name>Assign_Not_Found</name>
         <label>Assign Not Found</label>
@@ -227,7 +228,6 @@
         </value>
     </processMetadataValues>
     <processType>AutoLaunchedFlow</processType>
-    <runInMode>SystemModeWithoutSharing</runInMode>
     <recordLookups>
         <name>Get_Order</name>
         <label>Get Order</label>
@@ -272,6 +272,7 @@
         <sortOrder>Desc</sortOrder>
         <storeOutputAutomatically>true</storeOutputAutomatically>
     </recordLookups>
+    <runInMode>SystemModeWithoutSharing</runInMode>
     <start>
         <locationX>0</locationX>
         <locationY>0</locationY>
@@ -281,75 +282,75 @@
     </start>
     <status>Active</status>
     <variables>
+        <description>Delivery company handling the shipment, for example UPS or NovaHome Fleet.</description>
         <name>carrier</name>
         <dataType>String</dataType>
         <isCollection>false</isCollection>
         <isInput>false</isInput>
         <isOutput>true</isOutput>
-        <description>Delivery company handling the shipment, for example UPS or NovaHome Fleet.</description>
     </variables>
     <variables>
+        <description>Email address the customer used when placing the order. Used to verify the customer before sharing details.</description>
         <name>customerEmail</name>
         <dataType>String</dataType>
         <isCollection>false</isCollection>
         <isInput>true</isInput>
         <isOutput>false</isOutput>
-        <description>Email address the customer used when placing the order. Used to verify the customer before sharing details.</description>
     </variables>
     <variables>
+        <description>Estimated delivery date (ETA) of the order.</description>
         <name>estimatedDelivery</name>
         <dataType>Date</dataType>
         <isCollection>false</isCollection>
         <isInput>false</isInput>
         <isOutput>true</isOutput>
-        <description>Estimated delivery date (ETA) of the order.</description>
     </variables>
     <variables>
+        <description>True when an order matching both the order number and email was found.</description>
         <name>found</name>
         <dataType>Boolean</dataType>
         <isCollection>false</isCollection>
         <isInput>false</isInput>
         <isOutput>true</isOutput>
-        <description>True when an order matching both the order number and email was found.</description>
     </variables>
     <variables>
+        <description>Customer-ready sentence summarising the order status, carrier, tracking number and ETA.</description>
         <name>message</name>
         <dataType>String</dataType>
         <isCollection>false</isCollection>
         <isInput>false</isInput>
         <isOutput>true</isOutput>
-        <description>Customer-ready sentence summarising the order status, carrier, tracking number and ETA.</description>
     </variables>
     <variables>
+        <description>8-digit NovaHome order number, for example 00000100.</description>
         <name>orderNumber</name>
         <dataType>String</dataType>
         <isCollection>false</isCollection>
         <isInput>true</isInput>
         <isOutput>false</isOutput>
-        <description>8-digit NovaHome order number, for example 00000100.</description>
     </variables>
     <variables>
+        <description>Status of the order record (Draft or Activated).</description>
         <name>orderStatus</name>
         <dataType>String</dataType>
         <isCollection>false</isCollection>
         <isInput>false</isInput>
         <isOutput>true</isOutput>
-        <description>Status of the order record (Draft or Activated).</description>
     </variables>
     <variables>
+        <description>Delivery status: Processing, Shipped, In Transit, Out for Delivery, Delivered or Delayed.</description>
         <name>shipmentStatus</name>
         <dataType>String</dataType>
         <isCollection>false</isCollection>
         <isInput>false</isInput>
         <isOutput>true</isOutput>
-        <description>Delivery status: Processing, Shipped, In Transit, Out for Delivery, Delivered or Delayed.</description>
     </variables>
     <variables>
+        <description>Carrier tracking number for the shipment.</description>
         <name>trackingNumber</name>
         <dataType>String</dataType>
         <isCollection>false</isCollection>
         <isInput>false</isInput>
         <isOutput>true</isOutput>
-        <description>Carrier tracking number for the shipment.</description>
     </variables>
 </Flow>

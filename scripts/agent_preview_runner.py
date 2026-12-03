@@ -73,12 +73,22 @@ def run_case(agent, case):
         t.update(subagent=topic, actions=actions, adherence=adherence)
         all_actions += [a['name'] for a in actions]
     last = turns[-1]
-    ok = None
+    ok, why = None, []
     if 'expect_subagent' in case:
-        ok = last['subagent'] == case['expect_subagent']
-        if case.get('expect_action'):
-            ok = ok and case['expect_action'] in all_actions
-    return {'case': case, 'turns': turns, 'pass': ok, 'sessionId': sid}
+        exp = case['expect_subagent']
+        exp = exp if isinstance(exp, list) else [exp]
+        ok = last['subagent'] in exp
+        if not ok:
+            why.append(f"subagent {last['subagent']} not in {exp}")
+        if case.get('expect_action') and case['expect_action'] not in all_actions:
+            ok = False
+            why.append(f"action {case['expect_action']} not called")
+        if case.get('expect_contains_any'):
+            reply = last['reply'].lower()
+            if not any(k.lower() in reply for k in case['expect_contains_any']):
+                ok = False
+                why.append(f"reply lacks any of {case['expect_contains_any']}")
+    return {'case': case, 'turns': turns, 'pass': ok, 'why': '; '.join(why), 'sessionId': sid}
 
 
 def md_escape(s):
@@ -98,7 +108,7 @@ def main():
             results.append({'case': c, 'turns': [{'utterance': ' / '.join(c['utterances']), 'reply': f'ERROR: {e}',
                                                    'subagent': None, 'actions': [], 'adherence': None}], 'pass': False})
         r = results[-1]
-        print(f"  -> {r['turns'][-1]['subagent']} | {[a['name'] for t in r['turns'] for a in t['actions']]} | pass={r['pass']}", flush=True)
+        print(f"  -> {r['turns'][-1]['subagent']} | {[a['name'] for t in r['turns'] for a in t['actions']]} | pass={r['pass']} {r.get('why', '')}", flush=True)
 
     graded = [r for r in results if r['pass'] is not None]
     lines = [f'# {title}', '',
@@ -113,6 +123,8 @@ def main():
         acts = ', '.join(f"`{a['name']}`" for t in r['turns'] for a in t['actions']) or '—'
         reply = r['turns'][-1]['reply']
         res = {True: 'PASS', False: 'FAIL', None: '—'}[r['pass']]
+        if r['pass'] is False and r.get('why'):
+            res += f" ({md_escape(r['why'])})"
         lines.append(f"| {c['id']} | {c.get('category', '')} | {md_escape(utt)} | `{r['turns'][-1]['subagent']}` | {acts} | {md_escape(reply)} | {res} |")
     lines += ['', '<details><summary>Action inputs and Trust Layer instruction adherence</summary>', '']
     for r in results:
