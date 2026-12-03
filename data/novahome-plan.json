@@ -1,0 +1,58 @@
+[
+  {
+    "sobject": "Account",
+    "saveRefs": true,
+    "resolveRefs": false,
+    "files": [
+      "Account.json"
+    ]
+  },
+  {
+    "sobject": "Contact",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Contact.json"
+    ]
+  },
+  {
+    "sobject": "Loyalty_Member__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Loyalty_Member__c.json"
+    ]
+  },
+  {
+    "sobject": "Warranty__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Warranty__c.json"
+    ]
+  },
+  {
+    "sobject": "Order",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Order.json"
+    ]
+  },
+  {
+    "sobject": "Shipment__c",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Shipment__c.json"
+    ]
+  },
+  {
+    "sobject": "Case",
+    "saveRefs": true,
+    "resolveRefs": true,
+    "files": [
+      "Case.json"
+    ]
+  }
+]

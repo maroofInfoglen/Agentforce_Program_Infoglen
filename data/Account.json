@@ -1,0 +1,69 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "AccLakeside"
+      },
+      "Name": "Lakeside Appliances",
+      "Industry": "Retail",
+      "Phone": "(512) 555-0101",
+      "BillingCity": "Austin",
+      "BillingStateCode": "TX",
+      "BillingCountryCode": "US",
+      "Type": "Customer - Direct"
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "AccHarbor"
+      },
+      "Name": "Harbor View Homes",
+      "Industry": "Construction",
+      "Phone": "(206) 555-0102",
+      "BillingCity": "Seattle",
+      "BillingStateCode": "WA",
+      "BillingCountryCode": "US",
+      "Type": "Customer - Direct"
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "AccPine"
+      },
+      "Name": "Pine Street Rentals",
+      "Industry": "Hospitality",
+      "Phone": "(303) 555-0103",
+      "BillingCity": "Denver",
+      "BillingStateCode": "CO",
+      "BillingCountryCode": "US",
+      "Type": "Customer - Channel"
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "AccSunrise"
+      },
+      "Name": "Sunrise Family Household",
+      "Industry": "Consulting",
+      "Phone": "(305) 555-0104",
+      "BillingCity": "Miami",
+      "BillingStateCode": "FL",
+      "BillingCountryCode": "US",
+      "Type": "Customer - Direct"
+    },
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "AccMaple"
+      },
+      "Name": "Maple Grove Bistro",
+      "Industry": "Hospitality",
+      "Phone": "(312) 555-0105",
+      "BillingCity": "Chicago",
+      "BillingStateCode": "IL",
+      "BillingCountryCode": "US",
+      "Type": "Customer - Channel"
+    }
+  ]
+}

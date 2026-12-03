@@ -1,0 +1,172 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W1"
+      },
+      "Serial_Number__c": "NH-RF-1001",
+      "Account__c": "@AccLakeside",
+      "Customer_Email__c": "ava.patel@example.com",
+      "Product_Name__c": "NovaChill French-Door Refrigerator RF-900",
+      "Purchase_Date__c": "2025-06-10",
+      "Warranty_Months__c": 24,
+      "Status__c": "Active",
+      "Coverage_Type__c": "Standard"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W2"
+      },
+      "Serial_Number__c": "NH-WM-1002",
+      "Account__c": "@AccLakeside",
+      "Customer_Email__c": "liam.nguyen@example.com",
+      "Product_Name__c": "NovaWash Front-Load Washer WM-450",
+      "Purchase_Date__c": "2023-02-01",
+      "Warranty_Months__c": 24,
+      "Status__c": "Expired",
+      "Coverage_Type__c": "Standard"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W3"
+      },
+      "Serial_Number__c": "NH-DW-1003",
+      "Account__c": "@AccHarbor",
+      "Customer_Email__c": "sofia.garcia@example.com",
+      "Product_Name__c": "NovaClean Dishwasher DW-300",
+      "Purchase_Date__c": "2024-09-15",
+      "Warranty_Months__c": 36,
+      "Status__c": "Active",
+      "Coverage_Type__c": "Extended"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W4"
+      },
+      "Serial_Number__c": "NH-OV-1004",
+      "Account__c": "@AccHarbor",
+      "Customer_Email__c": "noah.kim@example.com",
+      "Product_Name__c": "NovaBake Wall Oven OV-700",
+      "Purchase_Date__c": "2026-01-20",
+      "Warranty_Months__c": 12,
+      "Status__c": "Active",
+      "Coverage_Type__c": "Standard"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W5"
+      },
+      "Serial_Number__c": "NH-AC-1005",
+      "Account__c": "@AccPine",
+      "Customer_Email__c": "emma.johnson@example.com",
+      "Product_Name__c": "NovaAir Split AC AC-1800",
+      "Purchase_Date__c": "2022-05-05",
+      "Warranty_Months__c": 36,
+      "Status__c": "Expired",
+      "Coverage_Type__c": "Extended"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W6"
+      },
+      "Serial_Number__c": "NH-MW-1006",
+      "Account__c": "@AccPine",
+      "Customer_Email__c": "omar.haddad@example.com",
+      "Product_Name__c": "NovaWave Microwave MW-120",
+      "Purchase_Date__c": "2026-10-02",
+      "Warranty_Months__c": 12,
+      "Status__c": "Active",
+      "Coverage_Type__c": "Standard"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W7"
+      },
+      "Serial_Number__c": "NH-DR-1007",
+      "Account__c": "@AccSunrise",
+      "Customer_Email__c": "mia.rossi@example.com",
+      "Product_Name__c": "NovaDry Heat-Pump Dryer DR-500",
+      "Purchase_Date__c": "2025-12-15",
+      "Warranty_Months__c": 12,
+      "Status__c": "Active",
+      "Coverage_Type__c": "Standard"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W8"
+      },
+      "Serial_Number__c": "NH-RF-1008",
+      "Account__c": "@AccSunrise",
+      "Customer_Email__c": "ethan.brown@example.com",
+      "Product_Name__c": "NovaChill Side-by-Side RF-650",
+      "Purchase_Date__c": "2024-03-30",
+      "Warranty_Months__c": 24,
+      "Status__c": "Claimed",
+      "Coverage_Type__c": "Standard"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W9"
+      },
+      "Serial_Number__c": "NH-VC-1009",
+      "Account__c": "@AccMaple",
+      "Customer_Email__c": "zara.ahmed@example.com",
+      "Product_Name__c": "NovaVac Robot Vacuum VC-90",
+      "Purchase_Date__c": "2026-07-08",
+      "Warranty_Months__c": 12,
+      "Status__c": "Active",
+      "Coverage_Type__c": "Standard"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W10"
+      },
+      "Serial_Number__c": "NH-CT-1010",
+      "Account__c": "@AccMaple",
+      "Customer_Email__c": "lucas.silva@example.com",
+      "Product_Name__c": "NovaCook Induction Cooktop CT-360",
+      "Purchase_Date__c": "2023-11-11",
+      "Warranty_Months__c": 60,
+      "Status__c": "Active",
+      "Coverage_Type__c": "Extended"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W11"
+      },
+      "Serial_Number__c": "NH-WH-1011",
+      "Account__c": "@AccHarbor",
+      "Customer_Email__c": "sofia.garcia@example.com",
+      "Product_Name__c": "NovaHeat Water Heater WH-50",
+      "Purchase_Date__c": "2021-04-19",
+      "Warranty_Months__c": 72,
+      "Status__c": "Active",
+      "Coverage_Type__c": "Extended"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "W12"
+      },
+      "Serial_Number__c": "NH-FR-1012",
+      "Account__c": "@AccLakeside",
+      "Customer_Email__c": "ava.patel@example.com",
+      "Product_Name__c": "NovaFreeze Chest Freezer FR-200",
+      "Purchase_Date__c": "2024-12-01",
+      "Warranty_Months__c": 12,
+      "Status__c": "Expired",
+      "Coverage_Type__c": "Standard"
+    }
+  ]
+}

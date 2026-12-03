@@ -1,0 +1,75 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "Shp1"
+      },
+      "Order__c": "@Ord1",
+      "Carrier__c": "UPS",
+      "Tracking_Number__c": "1Z999AA10123456784",
+      "Status__c": "In Transit",
+      "Estimated_Delivery__c": "2026-12-06",
+      "Shipped_Date__c": "2026-11-28"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "Shp2"
+      },
+      "Order__c": "@Ord2",
+      "Carrier__c": "FedEx",
+      "Tracking_Number__c": "612999AA10123",
+      "Status__c": "Delivered",
+      "Estimated_Delivery__c": "2026-11-26",
+      "Shipped_Date__c": "2026-11-21"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "Shp3"
+      },
+      "Order__c": "@Ord3",
+      "Carrier__c": "NovaHome Fleet",
+      "Tracking_Number__c": "NHF-55821",
+      "Status__c": "Processing",
+      "Estimated_Delivery__c": "2026-12-10"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "Shp4"
+      },
+      "Order__c": "@Ord4",
+      "Carrier__c": "DHL",
+      "Tracking_Number__c": "JD014600006281",
+      "Status__c": "Delayed",
+      "Estimated_Delivery__c": "2026-12-09",
+      "Shipped_Date__c": "2026-11-30"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "Shp5"
+      },
+      "Order__c": "@Ord5",
+      "Carrier__c": "UPS",
+      "Tracking_Number__c": "1Z999AA10987654321",
+      "Status__c": "Out for Delivery",
+      "Estimated_Delivery__c": "2026-12-04",
+      "Shipped_Date__c": "2026-12-03"
+    },
+    {
+      "attributes": {
+        "type": "Shipment__c",
+        "referenceId": "Shp6"
+      },
+      "Order__c": "@Ord6",
+      "Carrier__c": "USPS",
+      "Tracking_Number__c": "9400111899223197428490",
+      "Status__c": "Shipped",
+      "Estimated_Delivery__c": "2026-12-07",
+      "Shipped_Date__c": "2026-12-02"
+    }
+  ]
+}

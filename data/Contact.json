@@ -1,0 +1,104 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ConAva"
+      },
+      "AccountId": "@AccLakeside",
+      "FirstName": "Ava",
+      "LastName": "Patel",
+      "Email": "ava.patel@example.com"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ConLiam"
+      },
+      "AccountId": "@AccLakeside",
+      "FirstName": "Liam",
+      "LastName": "Nguyen",
+      "Email": "liam.nguyen@example.com"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ConSofia"
+      },
+      "AccountId": "@AccHarbor",
+      "FirstName": "Sofia",
+      "LastName": "Garcia",
+      "Email": "sofia.garcia@example.com"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ConNoah"
+      },
+      "AccountId": "@AccHarbor",
+      "FirstName": "Noah",
+      "LastName": "Kim",
+      "Email": "noah.kim@example.com"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ConEmma"
+      },
+      "AccountId": "@AccPine",
+      "FirstName": "Emma",
+      "LastName": "Johnson",
+      "Email": "emma.johnson@example.com"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ConOmar"
+      },
+      "AccountId": "@AccPine",
+      "FirstName": "Omar",
+      "LastName": "Haddad",
+      "Email": "omar.haddad@example.com"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ConMia"
+      },
+      "AccountId": "@AccSunrise",
+      "FirstName": "Mia",
+      "LastName": "Rossi",
+      "Email": "mia.rossi@example.com"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ConEthan"
+      },
+      "AccountId": "@AccSunrise",
+      "FirstName": "Ethan",
+      "LastName": "Brown",
+      "Email": "ethan.brown@example.com"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ConZara"
+      },
+      "AccountId": "@AccMaple",
+      "FirstName": "Zara",
+      "LastName": "Ahmed",
+      "Email": "zara.ahmed@example.com"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ConLucas"
+      },
+      "AccountId": "@AccMaple",
+      "FirstName": "Lucas",
+      "LastName": "Silva",
+      "Email": "lucas.silva@example.com"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Order",
+        "referenceId": "Ord1"
+      },
+      "AccountId": "@AccLakeside",
+      "EffectiveDate": "2026-11-25",
+      "Status": "Draft",
+      "Customer_Email__c": "ava.patel@example.com",
+      "Description": "NovaHome web order"
+    },
+    {
+      "attributes": {
+        "type": "Order",
+        "referenceId": "Ord2"
+      },
+      "AccountId": "@AccHarbor",
+      "EffectiveDate": "2026-11-20",
+      "Status": "Draft",
+      "Customer_Email__c": "sofia.garcia@example.com",
+      "Description": "NovaHome web order"
+    },
+    {
+      "attributes": {
+        "type": "Order",
+        "referenceId": "Ord3"
+      },
+      "AccountId": "@AccPine",
+      "EffectiveDate": "2026-12-01",
+      "Status": "Draft",
+      "Customer_Email__c": "emma.johnson@example.com",
+      "Description": "NovaHome web order"
+    },
+    {
+      "attributes": {
+        "type": "Order",
+        "referenceId": "Ord4"
+      },
+      "AccountId": "@AccSunrise",
+      "EffectiveDate": "2026-11-29",
+      "Status": "Draft",
+      "Customer_Email__c": "mia.rossi@example.com",
+      "Description": "NovaHome web order"
+    },
+    {
+      "attributes": {
+        "type": "Order",
+        "referenceId": "Ord5"
+      },
+      "AccountId": "@AccMaple",
+      "EffectiveDate": "2026-12-02",
+      "Status": "Draft",
+      "Customer_Email__c": "zara.ahmed@example.com",
+      "Description": "NovaHome web order"
+    },
+    {
+      "attributes": {
+        "type": "Order",
+        "referenceId": "Ord6"
+      },
+      "AccountId": "@AccHarbor",
+      "EffectiveDate": "2026-11-30",
+      "Status": "Draft",
+      "Customer_Email__c": "noah.kim@example.com",
+      "Description": "NovaHome web order"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Case",
+        "referenceId": "Case1"
+      },
+      "AccountId": "@AccLakeside",
+      "ContactId": "@ConAva",
+      "Subject": "Refrigerator not cooling",
+      "Description": "My NovaChill RF-900 (serial NH-RF-1001) stopped cooling two days ago. Freezer is fine but the fridge section is at 50F. Food is spoiling, I need a technician urgently.",
+      "Status": "New",
+      "Priority": "High",
+      "Origin": "Phone"
+    },
+    {
+      "attributes": {
+        "type": "Case",
+        "referenceId": "Case2"
+      },
+      "AccountId": "@AccHarbor",
+      "ContactId": "@ConSofia",
+      "Subject": "Dishwasher leaving residue",
+      "Description": "The NovaClean DW-300 leaves a white film on glasses after every cycle. Tried the rinse aid setting. Would like guidance or a visit under my extended warranty.",
+      "Status": "Working",
+      "Priority": "Medium",
+      "Origin": "Email"
+    },
+    {
+      "attributes": {
+        "type": "Case",
+        "referenceId": "Case3"
+      },
+      "AccountId": "@AccSunrise",
+      "ContactId": "@ConMia",
+      "Subject": "Delivery delayed - order still not here",
+      "Description": "My dryer order was supposed to arrive this week but tracking says delayed. I took a day off work for the delivery. Please confirm a new date.",
+      "Status": "New",
+      "Priority": "Medium",
+      "Origin": "Web"
+    },
+    {
+      "attributes": {
+        "type": "Case",
+        "referenceId": "Case4"
+      },
+      "AccountId": "@AccPine",
+      "ContactId": "@ConOmar",
+      "Subject": "Microwave door latch broken",
+      "Description": "Door latch on the NovaWave MW-120 bought in October cracked. The microwave will not start. Requesting replacement part or exchange.",
+      "Status": "New",
+      "Priority": "Low",
+      "Origin": "Web"
+    },
+    {
+      "attributes": {
+        "type": "Case",
+        "referenceId": "Case5"
+      },
+      "AccountId": "@AccMaple",
+      "ContactId": "@ConZara",
+      "Subject": "Robot vacuum app not connecting",
+      "Description": "NovaVac VC-90 will not pair with the NovaHome app after the latest update. Restarted router and vacuum twice.",
+      "Status": "Escalated",
+      "Priority": "Medium",
+      "Origin": "Phone"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Email__c</fullName>
+    <description>Email the customer used at checkout; used to verify order lookups.</description>
+    <inlineHelpText>Email the customer used at checkout; used to verify order lookups.</inlineHelpText>
+    <label>Customer Email</label>
+    <type>Email</type>
+    <required>false</required>
+    <unique>false</unique>
+</CustomField>

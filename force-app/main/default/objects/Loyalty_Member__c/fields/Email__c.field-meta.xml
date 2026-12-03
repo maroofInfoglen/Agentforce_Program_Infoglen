@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Email__c</fullName>
+    <description>Member email address.</description>
+    <inlineHelpText>Member email address.</inlineHelpText>
+    <label>Email</label>
+    <type>Email</type>
+    <required>false</required>
+    <unique>false</unique>
+</CustomField>

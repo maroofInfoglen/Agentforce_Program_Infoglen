@@ -1,0 +1,124 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LmAva"
+      },
+      "Name": "Ava Patel",
+      "Contact__c": "@ConAva",
+      "Email__c": "ava.patel@example.com",
+      "Tier__c": "Gold",
+      "Points__c": 5200,
+      "Member_Since__c": "2022-03-14"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LmLiam"
+      },
+      "Name": "Liam Nguyen",
+      "Contact__c": "@ConLiam",
+      "Email__c": "liam.nguyen@example.com",
+      "Tier__c": "Silver",
+      "Points__c": 1850,
+      "Member_Since__c": "2023-07-02"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LmSofia"
+      },
+      "Name": "Sofia Garcia",
+      "Contact__c": "@ConSofia",
+      "Email__c": "sofia.garcia@example.com",
+      "Tier__c": "Platinum",
+      "Points__c": 12400,
+      "Member_Since__c": "2020-11-21"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LmNoah"
+      },
+      "Name": "Noah Kim",
+      "Contact__c": "@ConNoah",
+      "Email__c": "noah.kim@example.com",
+      "Tier__c": "Bronze",
+      "Points__c": 320,
+      "Member_Since__c": "2025-01-09"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LmEmma"
+      },
+      "Name": "Emma Johnson",
+      "Contact__c": "@ConEmma",
+      "Email__c": "emma.johnson@example.com",
+      "Tier__c": "Silver",
+      "Points__c": 2100,
+      "Member_Since__c": "2023-02-17"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LmOmar"
+      },
+      "Name": "Omar Haddad",
+      "Contact__c": "@ConOmar",
+      "Email__c": "omar.haddad@example.com",
+      "Tier__c": "Gold",
+      "Points__c": 6750,
+      "Member_Since__c": "2021-06-30"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LmMia"
+      },
+      "Name": "Mia Rossi",
+      "Contact__c": "@ConMia",
+      "Email__c": "mia.rossi@example.com",
+      "Tier__c": "Bronze",
+      "Points__c": 540,
+      "Member_Since__c": "2025-08-12"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LmEthan"
+      },
+      "Name": "Ethan Brown",
+      "Contact__c": "@ConEthan",
+      "Email__c": "ethan.brown@example.com",
+      "Tier__c": "Silver",
+      "Points__c": 2980,
+      "Member_Since__c": "2022-12-05"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LmZara"
+      },
+      "Name": "Zara Ahmed",
+      "Contact__c": "@ConZara",
+      "Email__c": "zara.ahmed@example.com",
+      "Tier__c": "Platinum",
+      "Points__c": 15100,
+      "Member_Since__c": "2019-09-18"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LmLucas"
+      },
+      "Name": "Lucas Silva",
+      "Contact__c": "@ConLucas",
+      "Email__c": "lucas.silva@example.com",
+      "Tier__c": "Bronze",
+      "Points__c": 150,
+      "Member_Since__c": "2026-05-25"
+    }
+  ]
+}
