@@ -1,0 +1,4 @@
+[
+  {"id": "S1", "category": "store hours", "utterances": ["What time does your Austin store open on Sunday?"], "expect_subagent": "store_hours", "expect_action": "get_store_hours"},
+  {"id": "S2", "category": "store hours (multi-turn)", "utterances": ["Is your store open late on Saturdays?", "Chicago"], "expect_subagent": "store_hours", "expect_action": "get_store_hours"}
+]

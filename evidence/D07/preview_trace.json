@@ -1,0 +1,65 @@
+[
+  {
+    "case": {
+      "id": "S1",
+      "category": "store hours",
+      "utterances": [
+        "What time does your Austin store open on Sunday?"
+      ],
+      "expect_subagent": "store_hours",
+      "expect_action": "get_store_hours"
+    },
+    "turns": [
+      {
+        "utterance": "What time does your Austin store open on Sunday?",
+        "reply": "The NovaHome Austin store opens at 10:00 AM on Sunday and closes at 6:00 PM. Would you like the address or info for another day?",
+        "planId": "01a23dbf-b176-7e7d-9a21-2ef0af32c6cf",
+        "subagent": "store_hours",
+        "actions": [
+          {
+            "name": "get_store_hours",
+            "input": {
+              "city": "Austin"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": null
+      }
+    ],
+    "pass": true,
+    "sessionId": "01a23dbf-8921-7d16-822a-715548f2b605"
+  },
+  {
+    "case": {
+      "id": "S2",
+      "category": "store hours (multi-turn)",
+      "utterances": [
+        "Is your store open late on Saturdays?",
+        "Chicago"
+      ],
+      "expect_subagent": "store_hours",
+      "expect_action": "get_store_hours"
+    },
+    "turns": [
+      {
+        "utterance": "Is your store open late on Saturdays?",
+        "reply": "Could you tell me which city’s NovaHome store you’re interested in? I’ll check the Saturday hours for you.",
+        "planId": "01a23dc0-1028-7028-9e6c-aef69ae5ddc2",
+        "subagent": "store_hours",
+        "actions": [],
+        "adherence": "HIGH"
+      },
+      {
+        "utterance": "Chicago",
+        "reply": "The Chicago NovaHome store is open until 8 PM on Saturdays. Would you like the full address or info for another day?",
+        "planId": "01a23dc0-3501-79ea-ac61-7639c5b803c6",
+        "subagent": "topic_selector",
+        "actions": [],
+        "adherence": "HIGH"
+      }
+    ],
+    "pass": false,
+    "sessionId": "01a23dbf-f61e-79ac-a083-7d12c858a388"
+  }
+]

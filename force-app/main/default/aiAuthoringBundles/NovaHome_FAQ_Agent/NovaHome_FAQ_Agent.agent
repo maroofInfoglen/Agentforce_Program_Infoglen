@@ -22,6 +22,7 @@ start_agent agent_router:
             go_to_warranty_policy: @utils.transition to @subagent.warranty_policy
             go_to_returns_refunds: @utils.transition to @subagent.returns_refunds
             go_to_delivery_options: @utils.transition to @subagent.delivery_options
+            go_to_store_hours: @utils.transition to @subagent.store_hours
             go_to_escalation: @utils.transition to @subagent.escalation
             go_to_off_topic: @utils.transition to @subagent.off_topic
             go_to_ambiguous_question: @utils.transition to @subagent.ambiguous_question
@@ -84,6 +85,43 @@ subagent delivery_options:
               - Installation and haul-away of the old appliance cost $79 per appliance.
               - Customers get a 4-hour delivery window by SMS the day before.
               For the status of a specific order, tell the customer to have their order number and email ready and ask the NovaHome Service Agent.
+
+subagent store_hours:
+    label: "Store Hours"
+    description: "Gives the address and opening hours of NovaHome stores (Austin, Seattle, Denver, Miami, Chicago) for any day of the week."
+
+    reasoning:
+        instructions: ->
+            | When the customer asks when a store opens or closes, or where it is, call {!@actions.get_store_hours} with the city they mention.
+              If they did not mention a city, ask which city's store they mean before calling the action.
+              Answer with the exact hours for the day they asked about, quoted from the action result. Never guess hours.
+        actions:
+            get_store_hours: @actions.get_store_hours
+                with city = ...
+
+    actions:
+        get_store_hours:
+            description: "Looks up the address and opening hours of the NovaHome store in a city."
+            label: "Get Store Hours"
+            target: "flow://NovaHome_Get_Store_Hours"
+            include_in_progress_indicator: True
+            progress_indicator_message: "Checking store hours..."
+            inputs:
+                city: string
+                    description: "City of the NovaHome store, for example Austin."
+                    label: "City"
+                    is_required: True
+            outputs:
+                storeHours: string
+                    label: "Store Hours"
+                    description: "Store address and opening hours for each day, or the list of store cities if the city is unknown."
+                    is_displayable: True
+                    filter_from_agent: False
+                storeFound: boolean
+                    label: "Store Found"
+                    description: "True when NovaHome has a store in the requested city."
+                    is_displayable: False
+                    filter_from_agent: False
 
 subagent escalation:
     label: "Escalation"
