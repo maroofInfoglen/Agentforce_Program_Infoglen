@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionIdentifier>/9Ud4bx+eg0+wTYJbK8+RD4bSVJxj+/McIzaRDZSxGE=_1</activeVersionIdentifier>
+    <description>D11: Field Generation template that fills Case.AI_Summary__c with a short summary grounded on Case fields.</description>
+    <developerName>Case_Summary</developerName>
+    <masterLabel>Case Summary</masterLabel>
+    <relatedEntity>Case</relatedEntity>
+    <relatedField>Case.AI_Summary__c</relatedField>
+    <templateVersions>
+        <content>You are a NovaHome customer service supervisor. Write a summary of the support case below for a service agent who is picking it up.
+
+Rules:
+- Use ONLY the case data provided. Do not invent product details, dates or promises.
+- Format exactly as:
+  Issue: one sentence.
+  Customer impact: one sentence (mention urgency if priority is High).
+  Product / serial: product and serial number if mentioned, otherwise &quot;Not provided&quot;.
+  Recommended next step: one sentence.
+- Plain text, no more than 80 words.
+
+Case data:
+- Case number: {!$Input:Case.CaseNumber}
+- Subject: {!$Input:Case.Subject}
+- Description: {!$Input:Case.Description}
+- Status: {!$Input:Case.Status}
+- Priority: {!$Input:Case.Priority}
+- Origin: {!$Input:Case.Origin}
+- Account: {!$Input:Case.Account.Name}
+</content>
+        <inputs>
+            <apiName>RelatedEntity</apiName>
+            <definition>SOBJECT://Case</definition>
+            <masterLabel>Related Entity</masterLabel>
+            <referenceName>Input:Case</referenceName>
+            <required>true</required>
+        </inputs>
+        <primaryModel>sfdc_ai__DefaultGPT4Omni</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>/9Ud4bx+eg0+wTYJbK8+RD4bSVJxj+/McIzaRDZSxGE=_1</versionIdentifier>
+    </templateVersions>
+    <type>einstein_gpt__fieldCompletion</type>
+    <visibility>Global</visibility>
+</GenAiPromptTemplate>
