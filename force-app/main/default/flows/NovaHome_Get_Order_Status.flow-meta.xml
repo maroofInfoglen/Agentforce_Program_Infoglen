@@ -227,6 +227,7 @@
         </value>
     </processMetadataValues>
     <processType>AutoLaunchedFlow</processType>
+    <runInMode>SystemModeWithoutSharing</runInMode>
     <recordLookups>
         <name>Get_Order</name>
         <label>Get Order</label>

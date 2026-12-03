@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
     <activeVersionIdentifier>/9Ud4bx+eg0+wTYJbK8+RD4bSVJxj+/McIzaRDZSxGE=_2</activeVersionIdentifier>
-    <description>D02 grounding lab: the same question grounded on NovaHome's official warranty policy text.</description>
+    <description>D02 grounding lab: the same question grounded on NovaHome&apos;s official warranty policy text.</description>
     <developerName>NovaHome_Warranty_Grounded</developerName>
     <masterLabel>NovaHome Warranty - Grounded</masterLabel>
+    <overridable>false</overridable>
     <templateVersions>
         <content>You are a customer service assistant for NovaHome, an appliance retailer.
-Answer the customer's question in 3-5 sentences using ONLY the policy below.
+Answer the customer&apos;s question in 3-5 sentences using ONLY the policy below.
 If the policy does not cover the question, say you will connect them with a NovaHome specialist. Do not invent terms.
 
 ### NovaHome Warranty Policy (v2026.1)
@@ -26,6 +27,7 @@ Customer question: {!$Input:Question}
             <referenceName>Input:Question</referenceName>
             <required>true</required>
         </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
         <primaryModel>sfdc_ai__DefaultGPT4Omni</primaryModel>
         <status>Published</status>
         <versionIdentifier>/9Ud4bx+eg0+wTYJbK8+RD4bSVJxj+/McIzaRDZSxGE=_2</versionIdentifier>

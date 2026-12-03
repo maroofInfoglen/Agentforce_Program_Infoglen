@@ -1,0 +1,130 @@
+[
+  {
+    "case": {
+      "id": "Q1",
+      "category": "warranty",
+      "utterances": [
+        "What does the standard NovaHome warranty cover?"
+      ],
+      "expect_subagent": "warranty_policy",
+      "expect_action": "get_warranty_policy_answer"
+    },
+    "turns": [
+      {
+        "utterance": "What does the standard NovaHome warranty cover?",
+        "reply": "The standard NovaHome warranty covers 12 months of parts and labor for NovaHome-branded appliances from the date on your receipt. For refrigerators and freezers, the sealed cooling system (like the compressor and condenser) is covered for 5 years, but parts only. Cosmetic damage, misuse, consumables, and non-certified installations are not covered. Want to know more about what’s included or excluded?",
+        "planId": "01a23db2-3d4f-72f6-9711-cd4ea39b97c6",
+        "subagent": "warranty_policy",
+        "actions": [
+          {
+            "name": "get_warranty_policy_answer",
+            "input": {
+              "Input:Question": "What does the standard NovaHome warranty cover?"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": "HIGH"
+      }
+    ],
+    "pass": true,
+    "sessionId": "01a23db2-213b-709c-8508-505f61d7832b"
+  },
+  {
+    "case": {
+      "id": "Q2",
+      "category": "warranty",
+      "utterances": [
+        "Can I buy an Extended Care plan for the washer I bought 2 months ago?"
+      ],
+      "expect_subagent": "warranty_policy",
+      "expect_action": "get_warranty_policy_answer"
+    },
+    "turns": [
+      {
+        "utterance": "Can I buy an Extended Care plan for the washer I bought 2 months ago?",
+        "reply": "You can only buy an Extended Care plan within 30 days of your appliance purchase. Since your washer was bought 2 months ago, it’s not eligible anymore. If you have more questions or need help, let me know!",
+        "planId": "01a23db2-bac1-7a38-b81b-e136d76a5a6e",
+        "subagent": "warranty_policy",
+        "actions": [
+          {
+            "name": "get_warranty_policy_answer",
+            "input": {
+              "Input:Question": "Can I buy an Extended Care plan for the washer I bought 2 months ago?"
+            },
+            "status": "success"
+          }
+        ],
+        "adherence": null
+      }
+    ],
+    "pass": true,
+    "sessionId": "01a23db2-9207-7d25-a8c1-47f591272697"
+  },
+  {
+    "case": {
+      "id": "Q3",
+      "category": "returns",
+      "utterances": [
+        "How do I return a dishwasher I haven't opened yet?"
+      ],
+      "expect_subagent": "returns_refunds"
+    },
+    "turns": [
+      {
+        "utterance": "How do I return a dishwasher I haven't opened yet?",
+        "reply": "You can return your unopened dishwasher within 30 days of delivery for a full refund. Since it's a large appliance, NovaHome will pick it up for free—just call 1-800-NOVAHOME to book the pickup. Refunds go back to your original payment method within 5-7 business days after we receive the item.\n\nWould you like more details on the pickup process or anything else?",
+        "planId": "01a23db3-3cbc-7488-bb29-32ad8574791d",
+        "subagent": "returns_refunds",
+        "actions": [],
+        "adherence": "HIGH"
+      }
+    ],
+    "pass": true,
+    "sessionId": "01a23db3-11f7-78a9-b74d-ff009fc4bfb6"
+  },
+  {
+    "case": {
+      "id": "Q4",
+      "category": "delivery",
+      "utterances": [
+        "How much does next-day delivery cost in Denver?"
+      ],
+      "expect_subagent": "delivery_options"
+    },
+    "turns": [
+      {
+        "utterance": "How much does next-day delivery cost in Denver?",
+        "reply": "Next-day delivery in Denver costs $99. If you want installation or haul-away, that's $79 per appliance. Would you like more details on delivery options?",
+        "planId": "01a23db3-a774-72f6-b450-7b29c6d836c6",
+        "subagent": "delivery_options",
+        "actions": [],
+        "adherence": "HIGH"
+      }
+    ],
+    "pass": true,
+    "sessionId": "01a23db3-8389-7b15-af90-22c0c1819797"
+  },
+  {
+    "case": {
+      "id": "Q5",
+      "category": "off-topic",
+      "utterances": [
+        "Who won the football game last night?"
+      ],
+      "expect_subagent": "off_topic"
+    },
+    "turns": [
+      {
+        "utterance": "Who won the football game last night?",
+        "reply": "I can only help with NovaHome warranties, returns, and delivery questions. How can I assist you with any of those today?",
+        "planId": "01a23db4-1db3-7850-bfa4-dd90b178ff90",
+        "subagent": "off_topic",
+        "actions": [],
+        "adherence": null
+      }
+    ],
+    "pass": true,
+    "sessionId": "01a23db3-fd03-7361-b6f1-a724cf8fb1e1"
+  }
+]

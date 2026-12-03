@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AiAgentDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <agentDSLEnabled>true</agentDSLEnabled>
+    <agentDescription>Answers NovaHome customers&apos; frequently asked questions about warranty policy, returns and refunds, and delivery options. Draft generated from a 3-line description (D04).</agentDescription>
+    <agentType>EinsteinServiceAgent</agentType>
+    <botUser>novahome.agent.3ba6d052fb23@agentforce.com</botUser>
+    <logPrivateConversationData>false</logPrivateConversationData>
+    <richContentEnabled>true</richContentEnabled>
+    <type>ExternalCopilot</type>
+</AiAgentDefinition>

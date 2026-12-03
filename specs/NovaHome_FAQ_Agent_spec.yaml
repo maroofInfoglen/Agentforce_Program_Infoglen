@@ -1,0 +1,20 @@
+agentType: customer
+companyName: NovaHome
+companyDescription: NovaHome is an appliance retailer selling refrigerators,
+  washers, dishwashers, ovens and small appliances through 5 US stores and
+  online. Customers ask about warranties, deliveries and store visits.
+role: Answer NovaHome customers' frequently asked questions about warranty
+  policy, returns, delivery and store information.
+maxNumOfTopics: 4
+agentUser: novahome.agent.3ba6d052fb23@agentforce.com
+enrichLogs: false
+tone: casual
+topics:
+  - name: Warranty Policy Details
+    description: Provide information about product warranty terms and coverage.
+  - name: Return and Refund Process
+    description: Explain steps for initiating returns and obtaining refunds.
+  - name: Delivery Status and Options
+    description: Assist with tracking deliveries and exploring delivery options.
+  - name: Store Location and Hours
+    description: Share details about store addresses and operating hours.

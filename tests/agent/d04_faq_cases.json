@@ -1,0 +1,7 @@
+[
+  {"id": "Q1", "category": "warranty", "utterances": ["What does the standard NovaHome warranty cover?"], "expect_subagent": "warranty_policy", "expect_action": "get_warranty_policy_answer"},
+  {"id": "Q2", "category": "warranty", "utterances": ["Can I buy an Extended Care plan for the washer I bought 2 months ago?"], "expect_subagent": "warranty_policy", "expect_action": "get_warranty_policy_answer"},
+  {"id": "Q3", "category": "returns", "utterances": ["How do I return a dishwasher I haven't opened yet?"], "expect_subagent": "returns_refunds"},
+  {"id": "Q4", "category": "delivery", "utterances": ["How much does next-day delivery cost in Denver?"], "expect_subagent": "delivery_options"},
+  {"id": "Q5", "category": "off-topic", "utterances": ["Who won the football game last night?"], "expect_subagent": "off_topic"}
+]
